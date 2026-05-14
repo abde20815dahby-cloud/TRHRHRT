@@ -1,0 +1,8 @@
+# Core app (install as needed for your environment)
+customtkinter
+Pillow
+beautifulsoup4
+fpdf2
+pyproj
+requests
+pymupdf>=1.24.0
